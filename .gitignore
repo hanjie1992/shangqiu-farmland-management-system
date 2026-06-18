@@ -1,0 +1,31 @@
+# Dependencies
+client/node_modules/
+server/target/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
+*.log
+
+# Uploads
+uploads/
+D:/uploads/
+
+# Build output
+client/dist/
+*.jar
+
+# Playwright
+.playwright-mcp/
+
+# Claude local
+.claude/

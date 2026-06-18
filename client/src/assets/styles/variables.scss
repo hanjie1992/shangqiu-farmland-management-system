@@ -1,0 +1,51 @@
+/* ============================================================
+ * 商丘市农业农村局智能农田管理系统 - SCSS 变量
+ * ============================================================ */
+
+// 主题色
+$primary-color: #2d6a4f;
+$primary-light: #40916c;
+$primary-lighter: #52b788;
+$primary-dark: #1b4332;
+$accent-color: #d4a373;
+$accent-light: #faedcd;
+
+// 功能色
+$success-color: #40916c;
+$warning-color: #e9c46a;
+$danger-color: #e76f51;
+$info-color: #457b9d;
+
+// 背景色
+$bg-color: #f0f4f0;
+$sidebar-bg: #1b4332;
+$card-bg: #ffffff;
+
+// 文字色
+$text-primary: #2d3436;
+$text-secondary: #636e72;
+$text-light: #b2bec3;
+
+// 边框
+$border-color: #e8ede8;
+
+// 圆角
+$radius-sm: 6px;
+$radius-md: 10px;
+$radius-lg: 14px;
+$radius-xl: 20px;
+
+// 阴影
+$shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.04);
+$shadow-md: 0 4px 16px rgba(0, 0, 0, 0.06);
+$shadow-lg: 0 8px 32px rgba(0, 0, 0, 0.1);
+
+// 间距
+$spacing-xs: 4px;
+$spacing-sm: 8px;
+$spacing-md: 16px;
+$spacing-lg: 24px;
+$spacing-xl: 32px;
+
+// 字体
+$font-family: 'Microsoft YaHei', 'PingFang SC', -apple-system, BlinkMacSystemFont, sans-serif;
